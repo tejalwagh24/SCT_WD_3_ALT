@@ -28,9 +28,7 @@
 
 ## 🎥 Preview
 
-<p align="center">
-  <img src="preview.png" width="90%" />
-</p>
+<img src="https://raw.githubusercontent.com/tejalwagh24/SCT_WD_3_ALT/main/assets/preview.png" width="90%" />
 
 ---
 
