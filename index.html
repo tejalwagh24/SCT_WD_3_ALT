@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>XO Arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="intro" class="intro">
+  <h1>XO Arena</h1>
+  <button onclick="startGame('player')">2 Player</button>
+  <button onclick="startGame('ai')">Vs AI</button>
+</div>
+
+<div class="app">
+
+  <h1>XO Arena</h1>
+
+  <div class="top-bar">
+    <div>X: <span id="scoreX">0</span></div>
+    <div>O: <span id="scoreO">0</span></div>
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <div id="turn">Turn: X</div>
+
+  <div class="board" id="board"></div>
+
+  <div class="history">
+    <h3>History</h3>
+    <ul id="history"></ul>
+  </div>
+
+  <button class="reset" onclick="resetGame()">Reset</button>
+
+</div>
+
+<audio id="clickSound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"></audio>
+<audio id="winSound" src="https://assets.mixkit.co/active_storage/sfx/2018/2018-preview.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
